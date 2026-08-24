@@ -90,8 +90,6 @@ export default function ContactPage() {
                   </div>
                 ))}
               </dl>
-
-              <MapCard className="mt-10 aspect-[16/11]" />
             </div>
 
             <div>
@@ -107,6 +105,10 @@ export default function ContactPage() {
                 <ContactForm />
               </div>
             </div>
+          </div>
+
+          <div className="mx-auto mt-16 max-w-6xl px-6">
+            <MapCard className="aspect-[16/9] sm:aspect-[2.6/1]" />
           </div>
         </section>
       </main>

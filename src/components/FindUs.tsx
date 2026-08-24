@@ -3,7 +3,7 @@ import { Button } from "./ui";
 import MapCard from "./MapCard";
 import { services, site } from "@/lib/site";
 
-export default function FindUs() {
+export default function FindUs({ showTimes = true }: { showTimes?: boolean }) {
   return (
     <section className="bg-cream py-20 sm:py-24">
       <div className="mx-auto max-w-6xl px-6">
@@ -22,7 +22,7 @@ export default function FindUs() {
               will be at the door.
             </p>
 
-            <div className="mt-8 grid gap-8 sm:grid-cols-2">
+            <div className={`mt-8 grid gap-8 ${showTimes ? "sm:grid-cols-2" : ""}`}>
               <div>
                 <h3 className="text-[0.72rem] font-bold uppercase tracking-[0.2em] text-muted">
                   Address
@@ -41,6 +41,7 @@ export default function FindUs() {
                   </a>
                 </p>
               </div>
+              {showTimes && (
               <div>
                 <h3 className="text-[0.72rem] font-bold uppercase tracking-[0.2em] text-muted">
                   Times of services
@@ -59,6 +60,7 @@ export default function FindUs() {
                   ))}
                 </dl>
               </div>
+              )}
             </div>
 
             <div className="mt-9 flex flex-wrap gap-3">

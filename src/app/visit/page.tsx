@@ -129,7 +129,7 @@ export default function VisitPage() {
           </div>
         </section>
 
-        <FindUs />
+        <FindUs showTimes={false} />
       </main>
       <Footer />
     </>
