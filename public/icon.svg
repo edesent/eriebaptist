@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Erie Baptist Church">
+  <rect width="128" height="128" rx="24" fill="#0d3866"/>
+  <circle cx="64" cy="58" r="36" fill="#eeb54a"/>
+  <path d="M56 18h16v84H56Z" fill="#fdf6e8"/>
+  <path d="M32 46h64v16H32Z" fill="#fdf6e8"/>
+  <path d="M64 116C48 106 30 100 12 98c2-8 5-14 9-19 17 4 33 15 43 28Z" fill="#eeb54a"/>
+  <path d="M64 116c16-10 34-16 52-18-2-8-5-14-9-19-17 4-33 15-43 28Z" fill="#eeb54a"/>
+</svg>

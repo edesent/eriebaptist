@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-source-sans);
+  --font-display: var(--font-playfair);
+  --font-script: var(--font-yellowtail);
+
+  /* Erie Baptist brand — sampled from the church's own logo, banner and flyers */
+  --color-navy: #0d3866;
+  --color-navy-mid: #14497f;
+  --color-navy-deep: #0a2744;
+  --color-navy-ink: #081c31;
+
+  --color-gold: #d99a1f;
+  --color-gold-bright: #e8a418;
+  --color-gold-soft: #f0d9a4;
+  --color-gold-pale: #faeed3;
+
+  --color-prairie: #5d8f43;
+  --color-prairie-deep: #41703a;
+
+  --color-paper: #fffdf9;
+  --color-cream: #faf4ea;
+  --color-cream-deep: #f3e9d9;
+  --color-rule: #e6dac6;
+
+  --color-ink: #241d16;
+  --color-body: #4c4238;
+  --color-muted: #7c7062;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-body);
+  background-color: var(--color-paper);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Custom component classes MUST live in @layer components so Tailwind
+   utilities (text-*, font-*) can still override them. */
+@layer components {
+  .display {
+    font-family: var(--font-display);
+    color: var(--color-navy);
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    line-height: 1.08;
+  }
+  .script {
+    font-family: var(--font-script);
+    font-weight: 400;
+    line-height: 1.5;
+  }
+  /* Small caps eyebrow above a section heading */
+  .eyebrow {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--color-gold);
+  }
+  .prose-church p {
+    margin-bottom: 1.1rem;
+    line-height: 1.75;
+  }
+  .prose-church p:last-child { margin-bottom: 0; }
+}
+
+@layer base {
+  a { color: inherit; }
+}
+
+/* A thin gold rule with a diamond in the middle — echoes their banner */
+.rule-diamond {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.rule-diamond::before,
+.rule-diamond::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--color-gold-soft), transparent);
+}
+
+@keyframes riseIn {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.rise { animation: riseIn 0.9s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.d1 { animation-delay: 0.08s; }
+.d2 { animation-delay: 0.18s; }
+.d3 { animation-delay: 0.28s; }
+.d4 { animation-delay: 0.4s; }
+.d5 { animation-delay: 0.52s; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .rise { animation: none; }
+}
