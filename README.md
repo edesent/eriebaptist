@@ -165,5 +165,5 @@ change a service time there and the form follows.
 - **Keep it light.** Cream and white pages with navy and gold accents. Dark
   navy plates are used sparingly — a couple of bands and the footer. Subpage
   mastheads stay light on purpose.
-- **The map is click-to-load** (`src/components/MapCard.tsx`). A live Google
-  Maps iframe hijacks page scrolling, so it only mounts when a visitor asks.
+- **The map displays automatically** (`src/components/MapCard.tsx`), as requested.
+  The Google Maps iframe uses native lazy loading, with no click-to-load step.

@@ -1,4 +1,6 @@
 import Navbar from "@/components/Navbar";
+import { connection } from "next/server";
+import EventsPreview from "@/components/EventsPreview";
 import Footer from "@/components/Footer";
 import Hero from "@/components/Hero";
 import Welcome from "@/components/Welcome";
@@ -61,7 +63,8 @@ const jsonLd = {
   ),
 };
 
-export default function Home() {
+export default async function Home() {
+  await connection();
   return (
     <>
       <script
@@ -71,6 +74,7 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
+        <EventsPreview />
         <Welcome />
         <ValuesBand />
         <FirstVisit />

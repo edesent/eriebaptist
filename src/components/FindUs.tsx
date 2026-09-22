@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { Button } from "./ui";
 import MapCard from "./MapCard";
 import { services, site } from "@/lib/site";
@@ -73,17 +72,10 @@ export default function FindUs({ showTimes = true }: { showTimes?: boolean }) {
             </div>
           </div>
 
-          <div className="space-y-4">
-            <div className="relative aspect-[4/3] overflow-hidden rounded-sm">
-              <Image
-                src="/photos/church-exterior.jpg"
-                alt={`The white clapboard building of ${site.name} on a clear summer day`}
-                fill
-                sizes="(max-width: 1024px) 100vw, 48vw"
-                className="object-cover"
-              />
+          <div className="relative aspect-[4/3] lg:aspect-auto lg:min-h-[28rem]">
+            <div className="absolute inset-0">
+              <MapCard className="h-full w-full" />
             </div>
-            <MapCard className="aspect-[16/10]" />
           </div>
         </div>
       </div>

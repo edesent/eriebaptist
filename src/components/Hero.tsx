@@ -2,83 +2,60 @@ import Image from "next/image";
 import { Button } from "./ui";
 import { site } from "@/lib/site";
 
-const quickTimes = [
-  { label: "Sunday School", time: "9:30 am" },
-  { label: "Morning Worship", time: "10:30 am" },
-  { label: "Evening Worship", time: "6:00 pm" },
-  { label: "Wed. Bible Study", time: "7:00 pm" },
-];
-
 export default function Hero() {
   return (
-    <section className="relative overflow-hidden bg-cream">
+    <section className="relative isolate overflow-hidden bg-navy-ink">
+      <Image
+        src="/photos/church-family.jpg"
+        alt="The Erie Baptist Church family gathered at the front of the sanctuary"
+        fill
+        preload
+        sizes="100vw"
+        className="object-cover object-[center_82%]"
+      />
       <div
         aria-hidden
-        className="pointer-events-none absolute -top-56 left-1/2 h-[36rem] w-[36rem] -translate-x-1/2 rounded-full bg-gold-pale/60 blur-3xl"
+        className="pointer-events-none absolute inset-0 bg-navy-ink/80 lg:bg-[linear-gradient(90deg,rgba(8,28,49,0.95)_0%,rgba(8,28,49,0.85)_35%,rgba(8,28,49,0.35)_70%,rgba(8,28,49,0.18)_100%)] lg:bg-transparent"
       />
-      <div className="relative mx-auto max-w-4xl px-6 pb-16 pt-16 text-center sm:pt-20">
-        <p className="rise eyebrow">
-          {site.city}, {site.state} &nbsp;·&nbsp; Independent Baptist
-          <span className="hidden sm:inline">
-            {" "}&nbsp;·&nbsp; King James Bible
-          </span>
-        </p>
+      <div aria-hidden className="pointer-events-none absolute inset-0 bg-linear-to-t from-navy-ink/55 via-transparent to-transparent" />
+      <div className="relative mx-auto flex min-h-[40rem] max-w-7xl items-center px-6 py-20 sm:min-h-[44rem] sm:py-24 lg:min-h-[47rem]">
+        <div className="max-w-xl">
+          <p className="rise eyebrow text-gold-soft">
+            {site.city}, {site.state} &nbsp;·&nbsp; Independent Baptist
+            <span className="hidden sm:inline">
+              {" "}&nbsp;·&nbsp; King James Bible
+            </span>
+          </p>
 
-        <p className="rise d1 script mt-5 text-3xl text-gold sm:text-4xl">
-          {site.tagline}
-        </p>
+          <p className="rise d1 script mt-5 text-3xl text-gold-soft sm:text-4xl">
+            {site.tagline}
+          </p>
 
-        <h1 className="rise d2 display mt-4 text-[2.35rem] leading-[1.1] sm:text-[3.4rem]">
-          A place for you.
-          <br />
-          A people who care.
-          <br />
-          <span className="text-gold-bright">A God who loves you.</span>
-        </h1>
+          <h1 className="rise d2 display mt-4 text-[2.2rem] leading-[1.1] text-cream sm:text-[3.15rem]">
+            A place for you.
+            <br />
+            A people who care.
+            <br />
+            <span className="text-gold-soft">A God who loves you.</span>
+          </h1>
 
-        <p className="rise d3 mx-auto mt-7 max-w-xl text-[1.06rem] leading-relaxed text-body">
-          We are a Baptist church on South Butler Street in Erie, Kansas —
-          preaching that is rooted in the Bible, singing that honours the Lord,
-          and a church family that will be glad you came.
-        </p>
+          <p className="rise d3 mt-6 max-w-lg text-[1.06rem] leading-relaxed text-cream/90">
+            We are a Baptist church on South Butler Street in Erie, Kansas —
+            preaching that is rooted in the Bible, singing that honours the Lord,
+            and a church family that will be glad you came.
+          </p>
 
-        <div className="rise d4 mt-9 flex flex-wrap items-center justify-center gap-3">
-          <Button href="/visit">Plan your visit</Button>
-          <Button href="/contact" variant="outline">
-            Times &amp; directions
-          </Button>
+          <div className="rise d4 mt-7 flex flex-wrap items-center gap-3">
+            <Button href="/visit" variant="gold">Plan your visit</Button>
+            <Button href="/contact" variant="ghostLight">
+              Times &amp; directions
+            </Button>
+          </div>
         </div>
-
-        {/* Service times, right where a first-time visitor looks for them */}
-        <dl className="rise d5 mx-auto mt-12 grid max-w-2xl grid-cols-2 gap-x-6 gap-y-5 border-t border-rule pt-8 sm:grid-cols-4">
-          {quickTimes.map((t) => (
-            <div key={t.label}>
-              <dt className="text-[0.7rem] font-semibold uppercase tracking-[0.14em] text-muted">
-                {t.label}
-              </dt>
-              <dd className="display mt-1 text-xl tabular-nums">{t.time}</dd>
-            </div>
-          ))}
-        </dl>
       </div>
-
-      {/* Their own church family. Kept full width and shallow-cropped from the
-          ceiling down, so every face stays in frame. */}
-      <figure className="m-0">
-        <div className="relative aspect-[4/3] w-full sm:aspect-[1.7/1]">
-          <Image
-            src="/photos/church-family.jpg"
-            alt="The Erie Baptist Church family gathered at the front of the sanctuary"
-            fill
-            priority
-            sizes="100vw"
-            className="object-cover object-[center_82%]"
-          />
-        </div>
-        <figcaption className="bg-cream px-6 py-4 text-center text-[0.76rem] font-medium uppercase tracking-[0.18em] text-muted">
-          Our church family &nbsp;·&nbsp; {site.street}, {site.city}, {site.stateCode}
-        </figcaption>
-      </figure>
+      <p className="relative mx-auto max-w-7xl px-6 pb-6 text-[0.68rem] font-medium uppercase tracking-[0.16em] text-cream/75 lg:text-right">
+        Our church family &nbsp;·&nbsp; {site.city}, {site.state}
+      </p>
     </section>
   );
 }

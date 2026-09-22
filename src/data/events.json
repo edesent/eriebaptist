@@ -1,0 +1,35 @@
+[
+  {
+    "id": "tent-meeting",
+    "title": "Tent Revival with Evangelist Hagen Adams",
+    "draft": false,
+    "startDate": "2026-08-30",
+    "endDate": "2026-09-04",
+    "time": "Sunday: 10:00 am & 6:00 pm; Monday–Friday: 6:30 pm each evening",
+    "location": "Erie Baptist Church · 301 S Butler St., Erie, KS 66733",
+    "description": "A week of tent-revival services with evangelist Hagen Adams, hosted by Erie Baptist Church and Pastor Andrew Hobelmann. Services begin Sunday at 10:00 am and 6:00 pm, followed by evening services Monday through Friday at 6:30 pm.",
+    "recap": "Erie Baptist Church gathered for tent-revival services with evangelist Hagen Adams from August 30 through September 4, 2026. These photos from the church’s Facebook page capture preaching, the congregation under the tent, and volunteers working together outside.",
+    "sourceUrl": "https://www.facebook.com/photo.php?fbid=1507428518072280",
+    "poster": {
+      "src": "/photos/events/tent-revival-2026/banner.jpg",
+      "alt": "Erie Baptist Church’s original Tent Revival banner announcing August 30–September 4, 2026, with evangelist Hagen Adams"
+    },
+    "photos": [
+      {
+        "src": "/photos/events/tent-revival-2026/preaching.jpg",
+        "alt": "A preacher speaking at the wooden pulpit beneath the blue-and-white revival tent, with the congregation seated beside the platform",
+        "caption": "Preaching under the tent."
+      },
+      {
+        "src": "/photos/events/tent-revival-2026/congregation.jpg",
+        "alt": "Adults and children seated in folding chairs beneath the blue-and-white tent during a revival service",
+        "caption": "Gathered together for a revival service."
+      },
+      {
+        "src": "/photos/events/tent-revival-2026/tent-workers.jpg",
+        "alt": "Volunteers working together with poles and ropes beside the blue-and-white revival tent on the church lawn",
+        "caption": "Many helping hands around the tent."
+      }
+    ]
+  }
+]

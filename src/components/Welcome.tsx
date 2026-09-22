@@ -8,7 +8,7 @@ export default function Welcome() {
         <div className="relative">
           <div className="relative aspect-[4/5] overflow-hidden rounded-sm ring-1 ring-rule shadow-[0_30px_60px_-40px_rgba(13,56,102,0.55)]">
             <Image
-              src="/photos/pastor-family.jpg"
+              src="/photos/pastor-family-hd.png"
               alt="Pastor Andrew Hobelmann with his wife and five children"
               fill
               sizes="(max-width: 1024px) 100vw, 42vw"

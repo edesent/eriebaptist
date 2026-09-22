@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   MIN_FILL_MS,
   SERVICE_OPTIONS,
@@ -28,12 +28,16 @@ export default function PlanVisitForm() {
   // When the form first appeared, and a stable id for this attempt. Together
   // they let the server tell a person from a script, and shrug off a
   // double-click without sending the church two copies.
-  const openedAt = useRef(Date.now());
-  const attemptId = useRef(
-    typeof crypto !== "undefined" && "randomUUID" in crypto
-      ? crypto.randomUUID()
-      : `${Date.now()}-${Math.random().toString(36).slice(2)}`,
-  );
+  const openedAt = useRef(0);
+  const attemptId = useRef("");
+
+  useEffect(() => {
+    openedAt.current = Date.now();
+    attemptId.current =
+      typeof crypto !== "undefined" && "randomUUID" in crypto
+        ? crypto.randomUUID()
+        : `${Date.now()}-${Math.random().toString(36).slice(2)}`;
+  }, []);
 
   async function onSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();

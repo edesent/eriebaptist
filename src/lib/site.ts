@@ -1,5 +1,5 @@
 /**
- * Every piece of editable content for eriebaptistchurch.com lives in this file.
+ * General editable content lives here; special events live in src/data/events.json.
  * Change text here and it updates everywhere it appears on the site.
  */
 

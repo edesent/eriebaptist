@@ -68,6 +68,7 @@ export default function Footer() {
             © {new Date().getFullYear()} {site.name}. All rights reserved.
           </p>
           <nav className="flex flex-wrap gap-x-5 gap-y-2">
+            <Link href="/events" className="hover:text-cream">Events</Link>
             {nav.map((n) => (
               <Link key={n.href} href={n.href} className="hover:text-cream">
                 {n.label}
