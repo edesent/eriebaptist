@@ -110,11 +110,18 @@ export default function RootLayout({
         {/* Live chat bubble. A visitor's message opens a thread in the church's
             Slack channel; whoever answers there replies straight back into the
             bubble. This key is public by design — it only identifies which
-            church the message belongs to. */}
+            church the message belongs to.
+
+            data-greeting-message is both the little popup above the bubble and
+            the first line inside the chat. Naming the pastor is the point: it
+            reads as one person to ask, not a support desk. Set here rather than
+            in the chat backend because the attribute wins over the stored value
+            — keeping it in one place, in the repo, where it can be edited. */}
         <script
           src="https://slackwebsitechat.vercel.app/widget/wbc-chat.js"
           data-api="https://slackwebsitechat.vercel.app"
           data-key="wbc_59eb46f836841317d2fd88be86f9fc8c0ff1668ee8f05c19"
+          data-greeting-message="Do you have a question for Pastor Andrew?"
           defer
         />
       </body>
