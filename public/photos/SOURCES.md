@@ -63,6 +63,20 @@
   at 8:37 am local time. Location data places it at the church.
 - Original `IMG_1759.jpg`, 3024 × 4032 portrait, unretouched. Resized to
   1350 × 1800, no crop.
-- **Kept portrait on purpose.** The five children fill the frame from top to
-  bottom, so any 4:3 crop for a ministry card cuts one of them out. The gallery
-  is masonry and lets each photo keep its own shape, so it lives there instead.
+- Kept portrait for the gallery, which is masonry and lets each photo keep its
+  own shape.
+
+## children-sunday-morning-wide.jpg
+
+- The same photograph as above, cropped 4:3 for the Children's Ministry card at
+  the user's request. 1800 × 1350, from the band y 750-3018 of the original.
+- **That band was chosen by eye, not by arithmetic, and it is the only one that
+  works.** The children fill the frame top to bottom, and 2268px is the tallest
+  4:3 band a 3024-wide image allows — which is less than the group needs. Crop
+  any lower and the girl in the maroon dress loses the top of her head above the
+  eyebrows; any higher and the toddler in front is cut at the chin. At 750 every
+  face is whole: the maroon dress girl loses a sliver of hair at the top edge,
+  and the toddler is cropped at the shoulders, which is normal for a foreground
+  subject.
+- If this photo is ever re-cropped, check both of those children before shipping
+  it. The failure is not subtle but it is easy to miss in a thumbnail.

@@ -130,8 +130,8 @@ export const ministries = [
   },
   {
     title: "Children’s Ministry",
-    photo: "/photos/kids-field-day.jpg",
-    alt: "Children playing outdoor games on the lawn beside the church building",
+    photo: "/photos/children-sunday-morning-wide.jpg",
+    alt: "Five small children around a classroom table with crayons and paper on a Sunday morning, all looking up at the camera",
     body:
       "A children’s worship service for ages four through sixth grade, a nursery for the littlest ones, and plenty of games, cookouts and field days on the church lawn.",
   },
