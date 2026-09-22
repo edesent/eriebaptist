@@ -8,6 +8,7 @@ import {
   formatForSlack,
   hasUnexpectedFields,
   looksLikeBot,
+  primaryContact,
   sanitizeBlock,
   sanitizeLine,
   validatePlanVisit,
@@ -188,6 +189,29 @@ describe("formatForSlack", () => {
   test("says so plainly when no service was chosen", () => {
     const { data } = validatePlanVisit(submission({ preferredTime: "" }));
     assert.match(formatForSlack(data!), /They did not say/);
+  });
+
+  // The chat backend prints its own "Contact:" line from primaryContact, so
+  // the body must not repeat it — that read as duplication in the real post.
+  test("does not repeat the contact detail the post already shows", () => {
+    const { data } = validatePlanVisit(submission({ phone: "620-244-2012" }));
+    assert.equal(primaryContact(data!), "620-244-2012");
+    assert.ok(!formatForSlack(data!).includes("620-244-2012"));
+  });
+
+  test("shows the email as well when they left both", () => {
+    const { data } = validatePlanVisit(
+      submission({ phone: "620-244-2012", email: "jane@example.org" }),
+    );
+    assert.match(formatForSlack(data!), /\*Email:\* jane@example\.org/);
+  });
+
+  test("an email-only guest is not shown their email twice", () => {
+    const { data } = validatePlanVisit(
+      submission({ phone: "", email: "jane@example.org" }),
+    );
+    assert.equal(primaryContact(data!), "jane@example.org");
+    assert.ok(!formatForSlack(data!).includes("jane@example.org"));
   });
 });
 

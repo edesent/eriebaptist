@@ -185,14 +185,22 @@ export function looksLikeBot(raw: Record<string, unknown>): boolean {
   return false;
 }
 
+/** Whichever way of replying goes in the post's own "Contact" line. The chat
+ *  backend prints that line for us, so the body below must not repeat it. */
+export function primaryContact(data: PlanVisitInput): string {
+  return data.phone || data.email;
+}
+
 /** The message body that lands in Slack. Kept here so its shape can be tested
  *  without posting anything to the church's channel. */
 export function formatForSlack(data: PlanVisitInput): string {
+  // Only the contact detail the header line didn't already show.
+  const alsoReachableAt = data.phone && data.email ? `*Email:* ${data.email}` : null;
+
   const lines = [
     `*Coming to:* ${data.preferredTime || "They did not say"}`,
     data.partySize ? `*Who is coming:* ${data.partySize}` : null,
-    `*Phone:* ${data.phone || "—"}`,
-    `*Email:* ${data.email || "—"}`,
+    alsoReachableAt,
   ].filter((line): line is string => line !== null);
 
   if (data.notes) lines.push("", data.notes);

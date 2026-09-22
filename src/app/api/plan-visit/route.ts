@@ -3,6 +3,7 @@ import {
   formatForSlack,
   hasUnexpectedFields,
   looksLikeBot,
+  primaryContact,
   validatePlanVisit,
   type PlanVisitInput,
 } from "@/lib/planVisit/validation";
@@ -46,7 +47,7 @@ async function notifyChurch(
       apiKey,
       subject: "Planning a visit",
       name: data.name,
-      contact: data.phone || data.email,
+      contact: primaryContact(data),
       message: formatForSlack(data),
     }),
     signal: AbortSignal.timeout(10_000),
