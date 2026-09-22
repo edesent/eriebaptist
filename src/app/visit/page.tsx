@@ -4,6 +4,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { Button, SectionHeading, SubpageHero } from "@/components/ui";
 import FindUs from "@/components/FindUs";
+import PlanVisitForm from "@/components/PlanVisitForm";
 import { services, site, siteUrl, visitFaq } from "@/lib/site";
 
 export const metadata: Metadata = {
@@ -77,7 +78,7 @@ export default function VisitPage() {
                   <Button href={site.mapsUrl} external>
                     Get directions
                   </Button>
-                  <Button href="/contact" variant="outline">
+                  <Button href="#plan-a-visit" variant="outline">
                     Tell us you&rsquo;re coming
                   </Button>
                 </div>
@@ -126,6 +127,21 @@ export default function VisitPage() {
               </a>{" "}
               and let us help you.
             </p>
+          </div>
+        </section>
+
+        {/* Let us know you're coming. Optional, and said so — a form that feels
+            like a requirement keeps the shy visitor at home. */}
+        <section id="plan-a-visit" className="scroll-mt-24 bg-paper py-20 sm:py-24">
+          <div className="mx-auto max-w-3xl px-6">
+            <SectionHeading
+              eyebrow="Let us know"
+              title="Tell us you&rsquo;re coming"
+              intro="You are welcome to walk in on any Sunday with no warning at all. But if you would like someone watching for you at the door, tell us a little here and one of our people will look out for you."
+            />
+            <div className="mt-12">
+              <PlanVisitForm />
+            </div>
           </div>
         </section>
 

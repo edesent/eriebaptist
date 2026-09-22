@@ -105,7 +105,19 @@ export default function RootLayout({
       lang="en"
       className={`${playfair.variable} ${sourceSans.variable} ${yellowtail.variable} antialiased`}
     >
-      <body className="min-h-screen flex flex-col bg-paper">{children}</body>
+      <body className="min-h-screen flex flex-col bg-paper">
+        {children}
+        {/* Live chat bubble. A visitor's message opens a thread in the church's
+            Slack channel; whoever answers there replies straight back into the
+            bubble. This key is public by design — it only identifies which
+            church the message belongs to. */}
+        <script
+          src="https://slackwebsitechat.vercel.app/widget/wbc-chat.js"
+          data-api="https://slackwebsitechat.vercel.app"
+          data-key="wbc_59eb46f836841317d2fd88be86f9fc8c0ff1668ee8f05c19"
+          defer
+        />
+      </body>
     </html>
   );
 }

@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { getClientKey, isRateLimited } from "@/lib/formGuard/rateLimit";
 import { site } from "@/lib/site";
 
 /**
@@ -8,10 +9,43 @@ import { site } from "@/lib/site";
  */
 const ENDPOINT = "https://slackwebsitechat.vercel.app/api/chat/contact-form";
 
+// The rate limiter keeps its counts in memory, so this must not run on the edge.
+export const runtime = "nodejs";
+
+const MAX_BODY_BYTES = 12_000;
+
 export async function POST(request: Request) {
+  if (Number(request.headers.get("content-length") ?? "0") > MAX_BODY_BYTES) {
+    return NextResponse.json(
+      { error: "That message is longer than we can accept." },
+      { status: 413 },
+    );
+  }
+
+  // Namespaced so a contact message and a visit request don't share a budget.
+  if (isRateLimited(`contact:${getClientKey(request)}`)) {
+    return NextResponse.json(
+      {
+        error: `That is a few more than we can take at once. Please wait a little and try again, or call ${site.phone}.`,
+      },
+      { status: 429 },
+    );
+  }
+
   let payload: Record<string, unknown>;
   try {
-    payload = await request.json();
+    const text = await request.text();
+    if (text.length > MAX_BODY_BYTES) {
+      return NextResponse.json(
+        { error: "That message is longer than we can accept." },
+        { status: 413 },
+      );
+    }
+    const parsed: unknown = JSON.parse(text);
+    if (typeof parsed !== "object" || parsed === null || Array.isArray(parsed)) {
+      throw new Error("not an object");
+    }
+    payload = parsed as Record<string, unknown>;
   } catch {
     return NextResponse.json({ error: "Bad request." }, { status: 400 });
   }
