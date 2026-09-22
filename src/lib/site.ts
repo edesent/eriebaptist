@@ -136,6 +136,14 @@ export const ministries = [
       "A children’s worship service for ages four through sixth grade, a nursery for the littlest ones, and plenty of games, cookouts and field days on the church lawn.",
   },
   {
+    title: "Youth",
+    photo: "/photos/youth-group.jpg",
+    alt:
+      "The teenagers of Erie Baptist Church gathered around the church van in the parking lot at dusk",
+    body:
+      "Our teenagers are not waiting until they are grown to follow the Lord. They are in Sunday School at 9:30, in the midweek service on Wednesday, and piled into the van for whatever is next.",
+  },
+  {
     title: "Ladies’ Fellowship",
     photo: "/photos/ladies-fellowship.jpg",
     alt: "A table set with teapots, china cups and spring flowers for a ladies’ fellowship",

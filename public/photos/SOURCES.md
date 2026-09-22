@@ -22,3 +22,16 @@
 - Original 2048 × 1536 image, saved without alteration.
 - Saved as an alternative smaller group portrait. The homepage hero uses
   the original larger congregation photograph, `church-family.jpg`.
+
+## youth-group.jpg
+
+- Source: photograph supplied by the church, taken on an iPhone 14 on
+  September 19, 2026 at 6:20 pm local time. The file's location data places it
+  in southeast Kansas (37.921, -95.173), about 24 miles north of Erie — the
+  youth group out with the church van, not at the church building.
+- Original `IMG_3366.HEIC.jpg`, 3024 × 4032 portrait, unretouched.
+- Cropped to 4:3 for the ministry cards and resized to 1800 × 1350. The group
+  spans nearly the full width of the frame, so the crop keeps the whole width
+  and chooses the vertical band: the sunset above, the van and the church
+  building behind, the empty pavement below trimmed back.
+- No AI enhancement. Colour, exposure and detail are the camera original's.
