@@ -152,21 +152,25 @@ export const ministries = [
   },
   {
     title: "Seniors",
-    photo: "/photos/seniors-outing.jpg",
-    alt: "A group from Erie Baptist Church on an outing, standing in front of a historic white farmhouse",
+    photo: "/photos/seniors-lunch-out.jpg",
+    alt: "Nine members of Erie Baptist Church around a long table at a restaurant, turning to smile at the camera over their lunch",
     body:
       "Our seniors are the backbone of this church. They meet, they travel, and they keep praying for the generations coming up behind them.",
   },
   {
     title: "Fellowship & Meals",
-    photo: "/photos/fellowship-meal.jpg",
-    alt: "Church members seated around long tables for a fellowship meal in the fellowship hall",
+    photo: "/photos/fellowship-hall-dinner.jpg",
+    alt: "The church family eating together at long tables in the fellowship hall, under the basketball hoop and red wall padding",
     body:
       "Banquets, birthday-for-Jesus dinners, Valentine banquets, carry-in meals. Much of the life of a small church happens around a table, and ours is a full one.",
   },
 ] as const;
 
 export const gallery = [
+  { src: "/photos/children-sunday-morning.jpg", alt: "Five small children around a classroom table with crayons and paper on a Sunday morning, all looking up at the camera" },
+  { src: "/photos/fellowship-hall-dinner.jpg", alt: "The church family eating together at long tables in the fellowship hall, under the basketball hoop and red wall padding" },
+  { src: "/photos/seniors-lunch-out.jpg", alt: "Nine members of Erie Baptist Church around a long table at a restaurant, turning to smile at the camera over their lunch" },
+  { src: "/photos/youth-group.jpg", alt: "The teenagers of Erie Baptist Church gathered around the church van in the parking lot at dusk" },
   { src: "/photos/valentine-banquet.jpg", alt: "Tables set with white linens and red decorations for the church’s Valentine banquet" },
   { src: "/photos/kids-christmas-dinner.jpg", alt: "Children seated along a long table for a Christmas dinner in the fellowship hall" },
   { src: "/photos/ladies-fellowship.jpg", alt: "Teapots, china cups and spring flowers set out for a ladies’ fellowship" },

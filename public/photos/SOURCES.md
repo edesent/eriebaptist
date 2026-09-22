@@ -35,3 +35,34 @@
   and chooses the vertical band: the sunset above, the van and the church
   building behind, the empty pavement below trimmed back.
 - No AI enhancement. Colour, exposure and detail are the camera original's.
+
+## fellowship-hall-dinner.jpg
+
+- Source: photograph supplied by the church, taken May 5, 2026 at 5:17 pm local
+  time (a Tuesday). Location data places it at the church, 37.566, -95.243.
+- Original `IMG_1060.jpg`, 4032 × 3024, unretouched.
+- Already 4:3, but the top third was ceiling and light fixtures. Trimmed 324px
+  from the top and 216px from each side, then resized to 1800 × 1350. Everyone
+  in the room is still in frame.
+- Replaces `fellowship-meal.jpg` (700 × 526, scraped from the old WordPress
+  site) on the Fellowship & Meals card. The old file is kept, unused.
+
+## seniors-lunch-out.jpg
+
+- Source: photograph supplied by the church, taken April 14, 2026 at 11:00 am
+  local time (a Tuesday). Location data places it at 37.682, -95.448 — about
+  13 miles north-west of Erie, so a restaurant out of town, not the church.
+- Original `IMG_0893.jpg`, 4032 × 3024, unretouched. Already 4:3 and well
+  composed; resized to 1800 × 1350 with no crop.
+- Replaces `seniors-outing.jpg` (525 × 700, scraped from the old site) on the
+  Seniors card. The old file is kept, unused.
+
+## children-sunday-morning.jpg
+
+- Source: photograph supplied by the church, taken June 14, 2026 — a Sunday —
+  at 8:37 am local time. Location data places it at the church.
+- Original `IMG_1759.jpg`, 3024 × 4032 portrait, unretouched. Resized to
+  1350 × 1800, no crop.
+- **Kept portrait on purpose.** The five children fill the frame from top to
+  bottom, so any 4:3 crop for a ministry card cuts one of them out. The gallery
+  is masonry and lets each photo keep its own shape, so it lives there instead.
