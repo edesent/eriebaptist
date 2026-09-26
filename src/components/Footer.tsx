@@ -64,9 +64,22 @@ export default function Footer() {
 
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-7xl flex-col gap-4 px-6 py-6 text-xs text-cream/60 sm:flex-row sm:items-center sm:justify-between">
-          <p>
-            © {new Date().getFullYear()} {site.name}. All rights reserved.
-          </p>
+          <div className="space-y-1">
+            <p>
+              © {new Date().getFullYear()} {site.name}. All rights reserved.
+            </p>
+            <p>
+              <a
+                href="https://dfd.llc"
+                target="_blank"
+                rel="noreferrer noopener"
+                className="hover:text-cream hover:underline"
+              >
+                Church website development
+              </a>{" "}
+              by dfd.llc
+            </p>
+          </div>
           <nav className="flex flex-wrap gap-x-5 gap-y-2">
             <Link href="/events" className="hover:text-cream">Events</Link>
             {nav.map((n) => (
