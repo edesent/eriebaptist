@@ -1,5 +1,19 @@
 [
   {
+    "id": "pumpkin-patch-sunday-2026",
+    "title": "Pumpkin Patch Sunday",
+    "draft": false,
+    "startDate": "2026-10-11",
+    "time": "Following the morning service",
+    "location": "Erie Baptist Church · 301 S Butler St., Erie, KS 66733",
+    "description": "Join us for Pumpkin Patch Sunday! Kids age 12 and under can pick out two free pumpkins following the morning service. We will also have a free lunch for everyone. Bring the family and enjoy a special fall Sunday with us at Erie Baptist Church.",
+    "poster": {
+      "src": "/photos/events/pumpkin-patch-2026/chatgpt-image-sep-30-2026-03-28-37-pm.png",
+      "alt": "Erie Baptist Church Pumpkin Patch Sunday, October 11, with free pumpkins for kids age 12 and under"
+    },
+    "photos": []
+  },
+  {
     "id": "tent-meeting",
     "title": "Tent Revival with Evangelist Hagen Adams",
     "draft": false,
