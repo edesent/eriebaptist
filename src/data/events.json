@@ -14,6 +14,48 @@
     "photos": []
   },
   {
+    "id": "first-responders-sunday-2026",
+    "title": "First Responders Sunday",
+    "draft": false,
+    "startDate": "2026-10-18",
+    "time": "10:30 am · Chili lunch following the service",
+    "location": "Erie Baptist Church · 301 S Butler St., Erie, KS 66733",
+    "description": "Join us as we honor, appreciate, and pray for our police officers, firefighters, EMS, dispatchers, and all first responders. Each first responder will receive a special gift as our way of saying thank you for serving. A chili lunch and cook-off will follow the morning service.",
+    "poster": {
+      "src": "/photos/events/first-responders-sunday-2026/chatgpt-image-sep-19-2026-09-44-53-pm.png",
+      "alt": "Erie Baptist Church First Responders Sunday on October 18 at 10:30 am with chili lunch following the service"
+    },
+    "photos": []
+  },
+  {
+    "id": "carnival-sunday-2026",
+    "title": "Carnival Sunday",
+    "draft": false,
+    "startDate": "2026-10-25",
+    "time": "During Kids Kingdom",
+    "location": "Erie Baptist Church · 301 S Butler St., Erie, KS 66733",
+    "description": "Kids are invited to a special Carnival Sunday during Kids Kingdom! Come ready for carnival games, fun, and prizes as we enjoy a special Sunday for the children at Erie Baptist Church.",
+    "poster": {
+      "src": "/photos/events/carnival-sunday-2026/vintage-carnival-sunday-kids-event-banner.png",
+      "alt": "Carnival Sunday at Erie Baptist Church on October 25 during Kids Kingdom"
+    },
+    "photos": []
+  },
+  {
+    "id": "faith-bible-institute-2027",
+    "title": "Faith Bible Institute",
+    "draft": false,
+    "startDate": "2027-01-01",
+    "time": "Beginning January 2027",
+    "location": "Erie Baptist Church · 301 S Butler St., Erie, KS 66733",
+    "description": "Faith Bible Institute is coming to Erie Baptist Church beginning January 2027. This Bible-study program is an opportunity to grow in your knowledge of Scripture and receive structured Bible teaching. More enrollment and schedule information will be announced as the start date approaches.",
+    "poster": {
+      "src": "/photos/events/faith-bible-institute-2027/chatgpt-image-sep-30-2026-03-23-43-pm.png",
+      "alt": "Faith Bible Institute starting January 2027 at Erie Baptist Church"
+    },
+    "photos": []
+  },
+  {
     "id": "tent-meeting",
     "title": "Tent Revival with Evangelist Hagen Adams",
     "draft": false,
