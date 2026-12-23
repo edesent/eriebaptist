@@ -41,7 +41,7 @@ export default function MinistriesPage() {
                     sizes="(max-width: 1024px) 100vw, 48vw"
                     className="object-cover"
                     style={m.photo === "/photos/lighthouse-kids-logo.jpg" ? {
-                      clipPath: "polygon(0 0, 100% 0, 100% 84%, 84% 84%, 84% 100%, 0 100%)",
+                      clipPath: "polygon(0 1%, 100% 1%, 100% 84%, 84% 84%, 84% 99%, 0 99%)",
                     } : undefined}
                   />
                 </figure>
