@@ -167,6 +167,10 @@ export const ministries = [
 ] as const;
 
 export const gallery = [
+  { src: "/photos/events/candlelight-service-2026/choir.jpg", alt: "The choir sings Joy to the World in the Christmas-decorated sanctuary during the Candlelight Service." },
+  { src: "/photos/events/candlelight-service-2026/children-singing.jpg", alt: "Two children sing into microphones in front of the choir during the Candlelight Service." },
+  { src: "/photos/events/candlelight-service-2026/men-singing.jpg", alt: "Men sing from hymnals in front of the Christmas tree and Nativity display." },
+  { src: "/photos/events/thanksgiving-potluck-2026/fellowship.jpg", alt: "Church members gather around autumn-decorated tables and share a meal in the fellowship hall at the Thanksgiving potluck." },
   { src: "/photos/children-sunday-morning.jpg", alt: "Five small children around a classroom table with crayons and paper on a Sunday morning, all looking up at the camera" },
   { src: "/photos/fellowship-hall-dinner.jpg", alt: "The church family eating together at long tables in the fellowship hall, under the basketball hoop and red wall padding" },
   { src: "/photos/seniors-lunch-out.jpg", alt: "Nine members of Erie Baptist Church around a long table at a restaurant, turning to smile at the camera over their lunch" },
