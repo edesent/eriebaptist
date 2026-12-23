@@ -10,6 +10,6 @@ export default function manifest(): MetadataRoute.Manifest {
     display: "standalone",
     background_color: "#fffdf9",
     theme_color: "#0d3866",
-    icons: [{ src: "/icon.svg", sizes: "any", type: "image/svg+xml" }],
+    icons: [{ src: "/photos/erie-baptist-logo-white.jpg", sizes: "1129x1200", type: "image/jpeg" }],
   };
 }
