@@ -130,8 +130,8 @@ export const ministries = [
   },
   {
     title: "Children’s Ministry",
-    photo: "/photos/children-sunday-morning-wide.jpg",
-    alt: "Five small children around a classroom table with crayons and paper on a Sunday morning, all looking up at the camera",
+    photo: "/photos/kids-kingdom-logo.png",
+    alt: "Kids Kingdom — Erie Baptist Church logo featuring a crown and golden cross",
     body:
       "Kids Kingdom meets during the 10:30 am Sunday worship service, and Kids Connect meets Wednesday at 7:00 pm. We also offer Lighthouse Kids during Sunday School at 9:30 am and a nursery for the littlest ones. There is something for the whole family.",
   },
