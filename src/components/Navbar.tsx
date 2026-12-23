@@ -59,7 +59,7 @@ export default function Navbar() {
       >
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 py-3">
           <Link href="/" aria-label={`${site.name} home`}>
-            <Logo markClass="h-12 w-12 sm:h-14 sm:w-14" />
+            <Logo markClass="h-12 w-[60px] sm:h-14 sm:w-[70px]" />
           </Link>
 
           <nav className="hidden items-center gap-1 lg:flex">
