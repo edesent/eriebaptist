@@ -123,8 +123,8 @@ export const ministries = [
   },
   {
     title: "Discipleship",
-    photo: "/photos/church-family.jpg",
-    alt: "Discipleship graduates holding their certificates at the front of the sanctuary, surrounded by the church family",
+    photo: "/photos/discipleship-logo.jpg",
+    alt: "Erie Baptist Church Discipleship — Grow, Follow, Serve, Go — with an open Bible and sunrise",
     body:
       "Grounded to grow, equipped to serve, sent to share. Our discipleship course walks new and growing believers through the foundations of the Christian life, and finishes with a graduation the whole church celebrates.",
   },
