@@ -5,20 +5,22 @@ import { site } from "@/lib/site";
 export default function Hero() {
   return (
     <section className="relative isolate overflow-hidden bg-navy-ink">
-      <Image
-        src="/photos/church-family.jpg"
-        alt="The Erie Baptist Church family gathered at the front of the sanctuary"
-        fill
-        preload
-        sizes="100vw"
-        className="object-cover object-[center_82%]"
-      />
+      <div className="relative aspect-[2046/902] lg:absolute lg:inset-0 lg:aspect-auto">
+        <Image
+          src="/photos/candlelight-cover.jpg"
+          alt="The Erie Baptist Church choir singing during the Christmas Candlelight Service"
+          fill
+          preload
+          sizes="100vw"
+          className="object-cover object-center lg:object-[center_65%]"
+        />
+      </div>
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-0 bg-navy-ink/80 lg:bg-[linear-gradient(90deg,rgba(8,28,49,0.95)_0%,rgba(8,28,49,0.85)_35%,rgba(8,28,49,0.35)_70%,rgba(8,28,49,0.18)_100%)] lg:bg-transparent"
+        className="pointer-events-none absolute inset-0 hidden lg:block lg:bg-[linear-gradient(90deg,rgba(8,28,49,0.95)_0%,rgba(8,28,49,0.82)_35%,rgba(8,28,49,0.30)_70%,rgba(8,28,49,0.10)_100%)]"
       />
-      <div aria-hidden className="pointer-events-none absolute inset-0 bg-linear-to-t from-navy-ink/55 via-transparent to-transparent" />
-      <div className="relative mx-auto flex min-h-[40rem] max-w-7xl items-center px-6 py-20 sm:min-h-[44rem] sm:py-24 lg:min-h-[47rem]">
+      <div aria-hidden className="pointer-events-none absolute inset-0 hidden bg-linear-to-t from-navy-ink/55 via-transparent to-transparent lg:block" />
+      <div className="relative mx-auto flex max-w-7xl items-center px-6 py-10 sm:py-14 lg:min-h-[47rem] lg:py-24">
         <div className="max-w-xl">
           <p className="rise eyebrow text-gold-soft">
             {site.city}, {site.state} &nbsp;·&nbsp; Independent Baptist
@@ -54,7 +56,7 @@ export default function Hero() {
         </div>
       </div>
       <p className="relative mx-auto max-w-7xl px-6 pb-6 text-[0.68rem] font-medium uppercase tracking-[0.16em] text-cream/75 lg:text-right">
-        Our church family &nbsp;·&nbsp; {site.city}, {site.state}
+        Christmas Candlelight Service &nbsp;·&nbsp; {site.city}, {site.state}
       </p>
     </section>
   );
