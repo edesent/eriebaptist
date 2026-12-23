@@ -182,5 +182,21 @@
         "caption": "Thanksgiving fellowship around the tables."
       }
     ]
+  },
+  {
+    "id": "winter-youth-rally-2027",
+    "title": "Winter Youth Rally 2027",
+    "draft": false,
+    "startDate": "2027-01-30",
+    "endDate": "2027-01-30",
+    "time": "Time to be announced",
+    "location": "Eastland Baptist Church · Tulsa, Oklahoma",
+    "description": "Mark your calendars for the Winter Youth Rally on Saturday, January 30! Contact Pastor Andrew for details about our youth group's trip.",
+    "recap": "",
+    "poster": {
+      "src": "/photos/events/winter-youth-rally-2027/banner.jpg",
+      "alt": "Eastland Baptist Church Winter Youth Rally 2027 (WYR27) graphic"
+    },
+    "photos": []
   }
 ]
