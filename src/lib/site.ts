@@ -19,7 +19,7 @@ export const site = {
   tagline: "A Place Where You Fit!",
   descriptor:
     "An Independent, Fundamental, Soul-Winning, KJV Bible-Believing Church",
-  theme: "Rooted in Faith. Growing in Grace.",
+  theme: "2027 Theme: New Beginnings",
   values: ["Loving God", "Loving People", "Making Disciples"],
   description:
     "Erie Baptist Church is an independent, KJV Bible-believing Baptist church at 301 South Butler Street in Erie, Kansas. Sunday School 9:30, Morning Worship 10:30, Evening Worship 6:00, Wednesday Bible Study 7:00.",
@@ -119,7 +119,7 @@ export const ministries = [
     photo: "/photos/kids-christmas-dinner.jpg",
     alt: "Children gathered along a long table in the fellowship hall with one of the men of the church",
     body:
-      "Classes for every age at 9:30 each Sunday morning — children, teens, and adults, all working through the Scriptures together before the morning service.",
+      "Classes for every age at 9:30 each Sunday morning, including Lighthouse Kids, teens, and adults studying the Scriptures before the morning service.",
   },
   {
     title: "Discipleship",
@@ -133,7 +133,7 @@ export const ministries = [
     photo: "/photos/children-sunday-morning-wide.jpg",
     alt: "Five small children around a classroom table with crayons and paper on a Sunday morning, all looking up at the camera",
     body:
-      "A children’s worship service for ages four through sixth grade, a nursery for the littlest ones, and plenty of games, cookouts and field days on the church lawn.",
+      "Kids Kingdom meets during the 10:30 am Sunday worship service, and Kids Connect meets Wednesday at 7:00 pm. We also offer Lighthouse Kids during Sunday School at 9:30 am and a nursery for the littlest ones. There is something for the whole family.",
   },
   {
     title: "Youth",
