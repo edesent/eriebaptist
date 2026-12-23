@@ -31,13 +31,18 @@ export default function MinistriesPage() {
                   i % 2 === 1 ? "lg:[&>figure]:order-2" : ""
                 }`}
               >
-                <figure className="relative m-0 aspect-[4/3] overflow-hidden rounded-sm">
+                <figure
+                  className={`relative m-0 overflow-hidden rounded-sm ${m.photo === "/photos/lighthouse-kids-logo.jpg" ? "aspect-square bg-[#fdfdfd]" : "aspect-[4/3]"}`}
+                >
                   <Image
                     src={m.photo}
                     alt={m.alt}
                     fill
                     sizes="(max-width: 1024px) 100vw, 48vw"
                     className="object-cover"
+                    style={m.photo === "/photos/lighthouse-kids-logo.jpg" ? {
+                      clipPath: "polygon(0 0, 100% 0, 100% 84%, 84% 84%, 84% 100%, 0 100%)",
+                    } : undefined}
                   />
                 </figure>
                 <div>
