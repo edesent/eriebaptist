@@ -32,14 +32,16 @@ export default function GalleryPage() {
                   key={g.src}
                   className="mb-4 overflow-hidden rounded-sm border border-rule bg-cream"
                 >
-                  <Image
-                    src={g.src}
-                    alt={g.alt}
-                    width={1200}
-                    height={900}
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                    className="h-auto w-full"
-                  />
+                  <div className={"displayAspect" in g ? `relative overflow-hidden ${g.displayAspect}` : ""}>
+                    <Image
+                      src={g.src}
+                      alt={g.alt}
+                      width={1200}
+                      height={900}
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                      className={"displayAspect" in g ? "absolute inset-0 h-full w-full object-cover" : "h-auto w-full"}
+                    />
+                  </div>
                   <figcaption className="px-4 py-3 text-[0.82rem] leading-snug text-muted">
                     {g.alt}
                   </figcaption>
