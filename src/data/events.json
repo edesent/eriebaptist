@@ -11,7 +11,9 @@
       "src": "/photos/events/pumpkin-patch-2026/chatgpt-image-sep-30-2026-03-28-37-pm.png",
       "alt": "Erie Baptist Church Pumpkin Patch Sunday, October 11, with free pumpkins for kids age 12 and under"
     },
-    "photos": []
+    "photos": [],
+    "endDate": "2026-10-11",
+    "recap": ""
   },
   {
     "id": "first-responders-sunday-2026",
@@ -25,7 +27,9 @@
       "src": "/photos/events/first-responders-sunday-2026/chatgpt-image-sep-19-2026-09-44-53-pm.png",
       "alt": "Erie Baptist Church First Responders Sunday on October 18 at 10:30 am with chili lunch following the service"
     },
-    "photos": []
+    "photos": [],
+    "endDate": "2026-10-18",
+    "recap": ""
   },
   {
     "id": "carnival-sunday-2026",
@@ -39,7 +43,9 @@
       "src": "/photos/events/carnival-sunday-2026/vintage-carnival-sunday-kids-event-banner.png",
       "alt": "Carnival Sunday at Erie Baptist Church on October 25 during Kids Kingdom"
     },
-    "photos": []
+    "photos": [],
+    "endDate": "2026-10-25",
+    "recap": ""
   },
   {
     "id": "faith-bible-institute-2027",
@@ -54,7 +60,8 @@
       "src": "/photos/events/faith-bible-institute-2027/chatgpt-image-sep-30-2026-03-23-43-pm.png",
       "alt": "Faith Bible Institute starting January 2027 at Erie Baptist Church"
     },
-    "photos": []
+    "photos": [],
+    "recap": ""
   },
   {
     "id": "tent-meeting",
