@@ -32,7 +32,7 @@ export default function MinistriesPage() {
                 }`}
               >
                 <figure
-                  className={`relative m-0 overflow-hidden rounded-sm ${m.photo === "/photos/lighthouse-kids-logo.jpg" ? "aspect-square bg-[#fdfdfd]" : "aspect-[4/3]"}`}
+                  className={`relative m-0 overflow-hidden rounded-sm ${m.photo === "/photos/lighthouse-kids-logo.jpg" ? "aspect-square bg-[#fdfdfd]" : m.photo === "/photos/kids-kingdom-logo.png" ? "aspect-[3/2] bg-[#fefefe]" : "aspect-[4/3]"}`}
                 >
                   <Image
                     src={m.photo}
@@ -42,6 +42,8 @@ export default function MinistriesPage() {
                     className="object-cover"
                     style={m.photo === "/photos/lighthouse-kids-logo.jpg" ? {
                       clipPath: "polygon(0 1%, 100% 1%, 100% 84%, 84% 84%, 84% 99%, 0 99%)",
+                    } : m.photo === "/photos/kids-kingdom-logo.png" ? {
+                      clipPath: "inset(1% 0)",
                     } : undefined}
                   />
                 </figure>
