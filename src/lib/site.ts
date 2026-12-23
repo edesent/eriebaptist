@@ -206,14 +206,9 @@ export const gallery = [
   { src: "/photos/kids-christmas-dinner.jpg", alt: "Children seated along a long table for a Christmas dinner in the fellowship hall" },
   { src: "/photos/ladies-fellowship.jpg", alt: "Teapots, china cups and spring flowers set out for a ladies’ fellowship" },
   { src: "/photos/kids-outdoor-games.jpg", alt: "Children and workers on the church lawn during an outdoor games afternoon" },
-  { src: "/photos/seniors-outing.jpg", alt: "A group from the church posing in front of a historic white farmhouse on an outing" },
   { src: "/photos/birthday-jesus-cake.jpg", alt: "A sheet cake iced with “Happy Birthday Jesus” at a Christmas fellowship" },
   { src: "/photos/church-family.jpg", alt: "The Erie Baptist Church family gathered at the front of the sanctuary for a Discipleship graduation" },
   { src: "/photos/valentine-banquet-2.jpg", alt: "The fellowship hall decorated with red hearts and set for the Valentine banquet" },
-  { src: "/photos/kids-field-day.jpg", alt: "Children playing a game on the grass beside the church building" },
-  { src: "/photos/church-exterior.jpg", alt: "The white clapboard building of Erie Baptist Church on a clear summer day" },
-  { src: "/photos/church-front-door.jpg", alt: "The front steps and double doors of Erie Baptist Church at dusk" },
-  { src: "/photos/kids-playing.jpg", alt: "Children running and playing on the grass at a church field day" },
 ] as const;
 
 /** Their missions page, by region. Emails deliberately omitted — published
