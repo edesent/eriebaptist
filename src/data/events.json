@@ -11,9 +11,50 @@
       "src": "/photos/events/pumpkin-patch-2026/chatgpt-image-sep-30-2026-03-28-37-pm.png",
       "alt": "Erie Baptist Church Pumpkin Patch Sunday, October 11, with free pumpkins for kids age 12 and under"
     },
-    "photos": [],
+    "photos": [
+      {
+        "src": "/photos/events/pumpkin-patch-2026/children-picking-pumpkins.jpg",
+        "alt": "Children carrying pumpkins and choosing from rows of pumpkins spread across the lawn.",
+        "caption": "Children picking their pumpkins."
+      },
+      {
+        "src": "/photos/events/pumpkin-patch-2026/pumpkin-selection.jpg",
+        "alt": "Children search the outdoor pumpkin patch for pumpkins to take home.",
+        "caption": "A pumpkin patch on the church lawn."
+      },
+      {
+        "src": "/photos/events/pumpkin-patch-2026/setting-out-pumpkins.jpg",
+        "alt": "Volunteers set out pumpkins in rows on the church lawn before the event.",
+        "caption": "Preparing the pumpkin patch."
+      },
+      {
+        "src": "/photos/events/pumpkin-patch-2026/fall-fellowship.jpg",
+        "alt": "Church members gather outside near the pumpkin patch under a blue October sky.",
+        "caption": "Enjoying a fall Sunday together."
+      },
+      {
+        "src": "/photos/events/pumpkin-patch-2026/outdoor-lunch.jpg",
+        "alt": "Families eat lunch at outdoor tables beside the pumpkin patch.",
+        "caption": "Sharing a meal together."
+      },
+      {
+        "src": "/photos/events/pumpkin-patch-2026/lunch-line.jpg",
+        "alt": "Church members gather next to the outdoor tables and grill during Pumpkin Patch Sunday.",
+        "caption": "Fellowship and lunch outside."
+      },
+      {
+        "src": "/photos/events/pumpkin-patch-2026/cookout-grill.jpg",
+        "alt": "Volunteers grill food outside for the Pumpkin Patch Sunday lunch.",
+        "caption": "Preparing lunch for the church and guests."
+      },
+      {
+        "src": "/photos/events/pumpkin-patch-2026/families-gathering.jpg",
+        "alt": "Adults and children gather outside the fellowship building near the lunch tables and pumpkins.",
+        "caption": "Families enjoying Pumpkin Patch Sunday."
+      }
+    ],
     "endDate": "2026-10-11",
-    "recap": ""
+    "recap": "On October 11, Erie Baptist Church welcomed families for Pumpkin Patch Sunday. Children enjoyed choosing free pumpkins from the church lawn, and families shared a free lunch and fellowship after the morning service. Thank you to all who helped make this special day possible."
   },
   {
     "id": "first-responders-sunday-2026",
