@@ -95,5 +95,51 @@
         "caption": "Many helping hands around the tent."
       }
     ]
+  },
+  {
+    "id": "candlelight-service-2026",
+    "title": "Christmas Candlelight Service",
+    "draft": false,
+    "startDate": "2026-12-20",
+    "endDate": "2026-12-20",
+    "time": "6:00 pm",
+    "location": "Erie Baptist Church · 301 S Butler St., Erie, KS 66733",
+    "description": "Our church family gathered for a Christmas Candlelight Service.",
+    "recap": "On December 20, Erie Baptist Church came together to celebrate the birth of Jesus Christ through Christmas hymns, special music, and worship.",
+    "photos": [
+      {
+        "src": "/photos/events/candlelight-service-2026/choir.jpg",
+        "alt": "The choir sings Joy to the World in the Christmas-decorated sanctuary during the Candlelight Service.",
+        "caption": "Christmas hymns during the Candlelight Service."
+      },
+      {
+        "src": "/photos/events/candlelight-service-2026/children-singing.jpg",
+        "alt": "Two children sing into microphones in front of the choir during the Candlelight Service.",
+        "caption": "Young voices celebrating the birth of Christ."
+      },
+      {
+        "src": "/photos/events/candlelight-service-2026/men-singing.jpg",
+        "alt": "Men sing from hymnals in front of the Christmas tree and Nativity display.",
+        "caption": "Singing O Come, O Come Emmanuel together."
+      }
+    ]
+  },
+  {
+    "id": "thanksgiving-potluck-2026",
+    "title": "Thanksgiving Potluck",
+    "draft": false,
+    "startDate": "2026-11-15",
+    "endDate": "2026-11-15",
+    "time": "",
+    "location": "Erie Baptist Church · 301 S Butler St., Erie, KS 66733",
+    "description": "Our church family shared a Thanksgiving meal in the fellowship hall.",
+    "recap": "On November 15, our church family gathered around the tables for a Thanksgiving potluck and a time of fellowship.",
+    "photos": [
+      {
+        "src": "/photos/events/thanksgiving-potluck-2026/fellowship.jpg",
+        "alt": "Church members gather around autumn-decorated tables and share a meal in the fellowship hall at the Thanksgiving potluck.",
+        "caption": "Thanksgiving fellowship around the tables."
+      }
+    ]
   }
 ]
