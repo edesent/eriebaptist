@@ -54,10 +54,10 @@ export const metadata: Metadata = {
     siteName: site.name,
     images: [
       {
-        url: "/photos/church-exterior.jpg",
-        width: 1400,
-        height: 1050,
-        alt: `${site.name} on South Butler Street in Erie, Kansas`,
+        url: "/photos/candlelight-cover.jpg",
+        width: 2046,
+        height: 902,
+        alt: "Christmas Candlelight Service at Erie Baptist Church",
       },
     ],
   },
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${site.name} — ${site.tagline}`,
     description: site.description,
-    images: ["/photos/church-exterior.jpg"],
+    images: ["/photos/candlelight-cover.jpg"],
   },
   robots: isDemo
     ? { index: false, follow: false, nocache: true }
@@ -75,8 +75,8 @@ export const metadata: Metadata = {
         googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
       },
   icons: {
-    icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
-    apple: [{ url: "/icon.svg" }],
+    icon: [{ url: "/photos/erie-baptist-logo-white.jpg", type: "image/jpeg" }],
+    apple: [{ url: "/photos/erie-baptist-logo-white.jpg" }],
   },
   manifest: "/manifest.webmanifest",
   appleWebApp: {
