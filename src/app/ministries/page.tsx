@@ -32,7 +32,7 @@ export default function MinistriesPage() {
                 }`}
               >
                 <figure
-                  className={`relative m-0 overflow-hidden rounded-sm ${m.photo === "/photos/lighthouse-kids-logo.jpg" ? "aspect-square bg-[#fdfdfd]" : m.photo === "/photos/kids-kingdom-logo.png" ? "aspect-[3/2] bg-[#fefefe]" : "aspect-[4/3]"}`}
+                  className={`relative m-0 overflow-hidden rounded-sm ${m.photo === "/photos/lighthouse-kids-logo.jpg" ? "aspect-square bg-[#fdfdfd]" : m.photo === "/photos/kids-kingdom-logo.png" ? "aspect-[3/2] bg-[#fefefe]" : m.photo === "/photos/discipleship-logo.jpg" ? "aspect-square" : "aspect-[4/3]"}`}
                 >
                   <Image
                     src={m.photo}
