@@ -116,8 +116,8 @@ export const visitFaq = [
 export const ministries = [
   {
     title: "Sunday School",
-    photo: "/photos/kids-christmas-dinner.jpg",
-    alt: "Children gathered along a long table in the fellowship hall with one of the men of the church",
+    photo: "/photos/lighthouse-kids-logo.jpg",
+    alt: "Lighthouse Kids — Erie Baptist Church logo featuring a lighthouse, cross, and open Bible",
     body:
       "Classes for every age at 9:30 each Sunday morning, including Lighthouse Kids, teens, and adults studying the Scriptures before the morning service.",
   },
