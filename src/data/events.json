@@ -198,5 +198,37 @@
       "alt": "Eastland Baptist Church Winter Youth Rally 2027 (WYR27) graphic"
     },
     "photos": []
+  },
+  {
+    "id": "mens-knife-swap-2027",
+    "title": "2nd Annual Men's Knife Swap",
+    "draft": false,
+    "startDate": "2027-01-23",
+    "endDate": "2027-01-23",
+    "time": "10:00 am",
+    "location": "Fellowship Hall · Erie Baptist Church · 301 S Butler St., Erie, KS 66733",
+    "description": "Erie Baptist Church’s second annual men’s fellowship event will be held in the Fellowship Hall on Saturday, January 23 at 10:00 am.",
+    "recap": "",
+    "poster": {
+      "src": "/photos/events/mens-knife-swap-2027/banner.jpg",
+      "alt": "Second Annual Men's Knife Swap on January 23 at 10:00 am in the Fellowship Hall"
+    },
+    "photos": []
+  },
+  {
+    "id": "ladies-fellowship-2027",
+    "title": "Ladies' Fellowship",
+    "draft": false,
+    "startDate": "2027-02-27",
+    "endDate": "2027-02-27",
+    "time": "10:00 am",
+    "location": "Erie Baptist Church · 301 S Butler St., Erie, KS 66733",
+    "description": "Join us for a time of fellowship on Saturday, February 27 at 10:00 am at Erie Baptist Church.",
+    "recap": "",
+    "poster": {
+      "src": "/photos/events/ladies-fellowship-2027/banner.jpg",
+      "alt": "Ladies' Fellowship at Erie Baptist Church on February 27 at 10:00 am"
+    },
+    "photos": []
   }
 ]
